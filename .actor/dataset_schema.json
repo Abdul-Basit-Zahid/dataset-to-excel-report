@@ -1,0 +1,86 @@
+{
+    "actorSpecification": 1,
+    "fields": {
+        "type": "object",
+        "properties": {
+            "status": {
+                "type": "string"
+            },
+            "excelUrl": {
+                "type": "string",
+                "description": "The formatted Excel report."
+            },
+            "csvUrl": {
+                "type": "string"
+            },
+            "rowsInReport": {
+                "type": "integer"
+            },
+            "rowsRead": {
+                "type": "integer"
+            },
+            "removedByFilters": {
+                "type": "integer"
+            },
+            "duplicatesRemoved": {
+                "type": "integer"
+            },
+            "leftOutByRowLimit": {
+                "type": "integer"
+            },
+            "leftOutByCostLimit": {
+                "type": "integer"
+            },
+            "columns": {
+                "type": "integer"
+            },
+            "sheets": {
+                "type": "string"
+            }
+        }
+    },
+    "views": {
+        "overview": {
+            "title": "Report",
+            "transformation": {
+                "fields": [
+                    "excelUrl",
+                    "csvUrl",
+                    "rowsInReport",
+                    "duplicatesRemoved",
+                    "removedByFilters",
+                    "sheets",
+                    "status"
+                ]
+            },
+            "display": {
+                "component": "table",
+                "properties": {
+                    "excelUrl": {
+                        "label": "Excel report",
+                        "format": "link"
+                    },
+                    "csvUrl": {
+                        "label": "CSV",
+                        "format": "link"
+                    },
+                    "rowsInReport": {
+                        "label": "Rows"
+                    },
+                    "duplicatesRemoved": {
+                        "label": "Duplicates removed"
+                    },
+                    "removedByFilters": {
+                        "label": "Filtered out"
+                    },
+                    "sheets": {
+                        "label": "Sheets"
+                    },
+                    "status": {
+                        "label": "Status"
+                    }
+                }
+            }
+        }
+    }
+}

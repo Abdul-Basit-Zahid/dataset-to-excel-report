@@ -1,0 +1,136 @@
+{
+    "title": "Dataset to Excel Report",
+    "type": "object",
+    "schemaVersion": 1,
+    "properties": {
+        "datasetId": {
+            "title": "Dataset",
+            "type": "string",
+            "description": "Build the report from an Apify dataset, for example a scraper's results. When you connect this Actor as an integration, use {{resource.defaultDatasetId}}.",
+            "editor": "resourcePicker",
+            "resourceType": "dataset",
+            "resourcePermissions": [
+                "READ"
+            ],
+            "sectionCaption": "Your data (use one or more)"
+        },
+        "fileUrls": {
+            "title": "File links",
+            "type": "array",
+            "description": "Direct links to CSV, TSV, JSON, JSON Lines or XLSX files (first sheet), up to 10 files of 30 MB each.",
+            "editor": "stringList"
+        },
+        "items": {
+            "title": "Rows",
+            "type": "array",
+            "description": "Or paste rows as a JSON list. The example rows are skipped automatically when you pick a dataset or add a file link.",
+            "editor": "json",
+            "prefill": [
+                {
+                    "product": "Desk lamp",
+                    "shop": "Sample Shop A",
+                    "price": 18.5,
+                    "stock": 12,
+                    "added": "2026-11-02",
+                    "url": "https://example.com/1"
+                },
+                {
+                    "product": "Office chair",
+                    "shop": "Sample Shop B",
+                    "price": 99,
+                    "stock": 3,
+                    "added": "2026-11-05",
+                    "url": "https://example.com/2"
+                },
+                {
+                    "product": "Notebook set",
+                    "shop": "Sample Shop A",
+                    "price": 9.25,
+                    "stock": 40,
+                    "added": "2026-11-09",
+                    "url": "https://example.com/3"
+                },
+                {
+                    "product": "Monitor stand",
+                    "shop": "Sample Shop B",
+                    "price": 27,
+                    "stock": 8,
+                    "added": "2026-11-12",
+                    "url": "https://example.com/4"
+                }
+            ]
+        },
+        "splitBy": {
+            "title": "One sheet per value of",
+            "type": "string",
+            "description": "A column name, for example shop or country. Each value gets its own sheet (the 39 biggest; the rest share one).",
+            "editor": "textfield",
+            "sectionCaption": "Report layout"
+        },
+        "columns": {
+            "title": "Columns",
+            "type": "array",
+            "description": "Pick and order columns, one per line. Rename with an arrow: price -> Price (USD). Leave empty to keep all columns.",
+            "editor": "stringList"
+        },
+        "reportTitle": {
+            "title": "Report title",
+            "type": "string",
+            "description": "Shown at the top of the summary sheet.",
+            "editor": "textfield",
+            "default": "Data report"
+        },
+        "fileName": {
+            "title": "File name",
+            "type": "string",
+            "description": "Name of the Excel and CSV files, without the ending.",
+            "editor": "textfield",
+            "default": "report"
+        },
+        "includeSummary": {
+            "title": "Add a summary sheet",
+            "type": "boolean",
+            "description": "Row counts, totals and averages of number columns, and rows per group.",
+            "default": true
+        },
+        "alsoCsv": {
+            "title": "Also save a CSV file",
+            "type": "boolean",
+            "description": "The same rows and columns as plain CSV.",
+            "default": true
+        },
+        "filters": {
+            "title": "Filters",
+            "type": "array",
+            "description": "Keep only matching rows, one rule per line: price < 100, title contains lamp, email is not empty.",
+            "editor": "stringList",
+            "sectionCaption": "Clean up first"
+        },
+        "dedupeBy": {
+            "title": "Remove duplicates by",
+            "type": "array",
+            "description": "Column names that identify a row, for example url. Rows with the same values are kept once.",
+            "editor": "stringList"
+        },
+        "removeDuplicates": {
+            "title": "Remove identical rows",
+            "type": "boolean",
+            "description": "Remove rows that are the same in every column (ignored when \"Remove duplicates by\" is filled in).",
+            "default": false
+        },
+        "sortBy": {
+            "title": "Sort by",
+            "type": "string",
+            "description": "A column name, optionally followed by desc: price desc.",
+            "editor": "textfield"
+        },
+        "maxRows": {
+            "title": "Max rows",
+            "type": "integer",
+            "description": "Read at most this many rows. 0 means the limit of 100,000.",
+            "minimum": 0,
+            "maximum": 100000,
+            "default": 0
+        }
+    }
+}

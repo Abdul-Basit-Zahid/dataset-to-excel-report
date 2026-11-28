@@ -1,0 +1,21 @@
+{
+    "name": "dataset-to-excel-report",
+    "version": "0.1.0",
+    "description": "Formatted Excel reports from Apify datasets and data files.",
+    "type": "module",
+    "main": "src/main.js",
+    "engines": {
+        "node": ">=20"
+    },
+    "scripts": {
+        "start": "node src/main.js",
+        "test": "node --test \"test/*.test.js\""
+    },
+    "author": "",
+    "license": "ISC",
+    "private": true,
+    "dependencies": {
+        "apify": "^3.8.0",
+        "exceljs": "^4.4.0"
+    }
+}

@@ -1,0 +1,18 @@
+{
+    "actorSpecification": 1,
+    "name": "dataset-to-excel-report",
+    "title": "Dataset to Excel Report (Formatted XLSX & CSV)",
+    "description": "Turn an Apify dataset, CSV, JSON or Excel file into a tidy Excel report: a summary sheet, one sheet per category, readable columns, clickable links, real dates and numbers. Filter, remove duplicates, sort and rename first.",
+    "version": "0.1",
+    "buildTag": "latest",
+    "minMemoryMbytes": 512,
+    "maxMemoryMbytes": 4096,
+    "defaultMemoryMbytes": 1024,
+    "input": "./input_schema.json",
+    "output": "./output_schema.json",
+    "storages": {
+        "dataset": "./dataset_schema.json"
+    },
+    "dockerfile": "../Dockerfile",
+    "readme": "../README.md"
+}
