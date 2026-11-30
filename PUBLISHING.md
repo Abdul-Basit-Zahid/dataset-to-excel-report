@@ -28,3 +28,8 @@ The leading rivals already filter, dedupe, merge and save Excel files. This one'
 
 ## After publishing
 Check Issues, runs and the daily test (apify-maintain skill). Categories are assigned by Apify.
+
+
+## 30 November 2026: listing text correction
+
+- Listing text corrected: removed claims about custom styles and date formatting. The tool itself is unchanged. Removed the badge header and the link to the switched-off YouTube Transcript tool.

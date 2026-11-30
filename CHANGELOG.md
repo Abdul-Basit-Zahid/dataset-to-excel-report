@@ -1,5 +1,9 @@
 # Changelog
 
+## Listing correction (30 November 2026)
+
+- Listing text corrected: removed claims about custom styles and date formatting. The tool itself is unchanged.
+
 ## Security fix (28 November 2026)
 
 - Links that point to private or local network addresses are now refused however the address is written, on the first link and after redirects. The address is checked again at the moment of connecting.

@@ -1,13 +1,5 @@
 # Dataset to Excel Report
 
-[![Apify Store](https://img.shields.io/badge/Apify%20Store-Run%20Actor-FF9800?style=for-the-badge&logo=apify&logoColor=white)](https://apify.com/abzalp/dataset-to-excel-report)
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg?style=for-the-badge)](LICENSE)
-[![Free Tier Supported](https://img.shields.io/badge/Free%20Tier-5%20USD%20Monthly-brightgreen?style=for-the-badge)](https://apify.com/abzalp/dataset-to-excel-report)
-
-> 🚀 **[Run this Actor on Apify Store](https://apify.com/abzalp/dataset-to-excel-report)** — Instant cloud execution with zero setup, zero proxies needed, and free monthly credits.
-
-
-
 Turn an Apify dataset, or a CSV, JSON or Excel file, into a **tidy Excel report you can send as it is**: a summary sheet, one sheet per category, readable columns, clickable links, and real numbers and dates. A CSV copy comes with it.
 
 **What you get**
@@ -84,16 +76,11 @@ Your data is processed inside your own Apify run and isn't sent to another servi
 
 Found a bug or need a feature? Open an issue on the **Issues** tab, and include the run link.
 
-
 ---
 
-## 🔗 Related Developer Tools & Ecosystem
+## More tools by the same developer
 
-Extend your automation workflows with our companion tools on the Apify Store:
-
-* 📄 **[YouTube Transcript & Subtitle Extractor](https://apify.com/abzalp/youtube-transcript-extractor)** — Extract clean video transcripts in Markdown & JSON for AI and LLMs.
-* 📊 **[Google Sheets Sync & Importer](https://apify.com/abzalp/google-sheets-sync)** — Automatically export and append Apify dataset rows directly to Google Sheets.
-* 📑 **[Dataset to Excel Report Generator](https://apify.com/abzalp/dataset-to-excel-report)** — Convert raw scraping datasets into styled, formatted Excel (.xlsx) reports with auto-filters.
-* 📸 **[Website Screenshot & PDF Capture API](https://apify.com/abzalp/website-screenshot)** — Capture full-page screenshots and PDFs with mobile/retina presets and ad-blocking.
-* 🖼️ **[AI Image Upscaler & Enhancer](https://apify.com/abzalp/ai-image-upscaler)** — Upscale low-resolution photos and images to 4K Ultra HD.
-* 🎥 **[Video Compressor & Audio Extractor](https://apify.com/abzalp/video-compressor-converter)** — Fast video compression, format conversion, and clean MP3 audio extraction.
+- [Google Sheets Export & Sync](https://apify.com/abzalp/google-sheets-sync): send an Apify dataset to a Google Sheet.
+- [Website Screenshot & PDF](https://apify.com/abzalp/website-screenshot): capture web pages as images or PDFs.
+- [AI Image Upscaler](https://apify.com/abzalp/ai-image-upscaler): enlarge photos and artwork (not suited to small text).
+- [Video Compressor & Converter](https://apify.com/abzalp/video-compressor-converter): compress, convert and trim your own videos.
