@@ -1,5 +1,9 @@
 # Changelog
 
+## 1 Dec 2026
+
+- Added a description of the files a run saves, so they are labelled on Apify. The way the tool works is unchanged.
+
 ## Listing correction (30 November 2026)
 
 - Listing text corrected: removed claims about custom styles and date formatting. The tool itself is unchanged.

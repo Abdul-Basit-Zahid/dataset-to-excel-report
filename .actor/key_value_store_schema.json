@@ -1,0 +1,21 @@
+{
+  "actorKeyValueStoreSchemaVersion": 1,
+  "title": "Excel report run files",
+  "collections": {
+    "workbook": {
+      "key": "report.xlsx",
+      "title": "Excel report",
+      "description": "The workbook, under the default file name. A custom file name is saved under that name instead."
+    },
+    "csv": {
+      "key": "report.csv",
+      "title": "CSV copy",
+      "description": "The CSV copy, under the default file name."
+    },
+    "summary": {
+      "key": "OUTPUT",
+      "title": "Run summary",
+      "description": "Counts and settings for the finished run."
+    }
+  }
+}
